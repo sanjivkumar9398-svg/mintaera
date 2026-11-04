@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mintaera Consulting LLP | Business Growth. Sales Strategy. Revenue Acceleration.</title>
+<meta name="description" content="Mintaera Consulting LLP helps businesses build stronger sales strategies, win the right customers and scale revenue sustainably.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--em:#087A50;--deep:#064E3B;--ink:#0a2a21;--ovr:255,255,255;--fresh:#A3E6B0;--mint:#DDF5E5;--bg:#fff;--alt:#F7FBF8;--tx:#17251F;--mut:#58695f;--line:#dce6e0;--on:#064E3B;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ovr:11,22,18;--bg:#0b1612;--alt:#0f1f18;--tx:#e8f3ec;--mut:#9db8a9;--line:#244235;--mint:#12301f;--on:#A3E6B0;--em:#2bb67e}}
+:root[data-theme="dark"]{--ovr:11,22,18;--bg:#0b1612;--alt:#0f1f18;--tx:#e8f3ec;--mut:#9db8a9;--line:#244235;--mint:#12301f;--on:#A3E6B0;--em:#2bb67e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(110px + env(safe-area-inset-top,0px));height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--tx);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1.1;margin:0}
+h1{font-size:clamp(2.3rem,5.2vw,4.4rem);font-weight:700}h2{font-size:clamp(1.9rem,3.8vw,3rem)}h3{font-size:1.25rem;letter-spacing:-.015em}
+p{margin:0}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--fresh);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px;position:relative}
+section{padding:96px 0}
+.kick{display:block;font-weight:700;font-size:.9rem;color:var(--em);margin-bottom:14px;padding-left:44px;position:relative}
+.kick::before{content:"";position:absolute;left:0;top:.7em;width:32px;height:3px;background:var(--fresh)}
+.sub{color:var(--mut);max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--fresh);cursor:pointer;font:700 16px Inter,system-ui,sans-serif;padding:15px 28px;background:var(--fresh);color:var(--ink);transition:.2s}
+.btn:hover{background:transparent;color:#fff}
+.btn.out{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.btn.out:hover{background:#fff;color:var(--ink)}
+.btn.dk{background:var(--deep);border-color:var(--deep);color:#fff}.btn.dk:hover{background:transparent;color:var(--deep)}
+/* photo slots */
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5b43,#064E3B 55%,#0a2a21);background-size:cover;background-position:center}
+.ph svg.cr{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.9}
+.ph.has svg.cr{display:none}
+/* top bar + nav */
+.top{background:var(--ink);color:#c6e8d3;font-size:.85rem;padding:8px 0}
+.top .wrap{display:flex;justify-content:space-between;gap:16px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:78px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;font-size:1.15rem}
+.logo svg{width:32px;height:32px}
+nav{display:flex;gap:4px;margin-left:auto;align-items:center;height:100%}
+nav>a,nav>.sv>button{background:none;border:0;font:600 15px Inter,system-ui,sans-serif;color:var(--tx);padding:0 14px;height:78px;cursor:pointer;border-bottom:4px solid transparent;display:flex;align-items:center}
+nav>a:hover,nav>.sv>button:hover,.sv.open>button{border-color:var(--em)}
+.sv{position:static;height:100%}
+.mega{position:absolute;left:0;right:0;top:100%;display:grid;grid-template-columns:1fr 1.2fr;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--fresh);box-shadow:0 30px 50px -30px rgba(6,78,59,.5);opacity:0;visibility:hidden;transform:translateY(6px);transition:.25s}
+.sv.open .mega{opacity:1;visibility:visible;transform:none}
+.mega ul{list-style:none;margin:0;padding:18px}
+.mega li button{width:100%;text-align:left;border:0;border-left:4px solid transparent;background:none;font:700 1.15rem Inter,system-ui,sans-serif;letter-spacing:-.01em;color:var(--tx);padding:20px 22px;cursor:pointer;display:flex;justify-content:space-between;transition:.2s}
+.mega li button.on{background:var(--mint);border-left-color:var(--em);color:var(--on)}
+.mdesc{padding:44px 48px;background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.mdesc h3{font-size:1.8rem}.mdesc p{color:#c6e8d3;max-width:44ch}.mdesc a{font-weight:700;color:var(--fresh)}
+.burger{display:none;margin-left:auto;background:none;border:2px solid var(--tx);width:44px;height:44px;font-size:20px;cursor:pointer;color:var(--tx)}
+.cta{padding:12px 22px;font-size:15px}
+@media(max-width:960px){.burger{display:block}.bar>.cta{display:none}nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;height:auto;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 28px 16px}nav.show{display:flex}nav>a,nav>.sv>button{height:52px}.mega{position:static;display:none;opacity:1;visibility:visible;transform:none;grid-template-columns:1fr;box-shadow:none;border:0}.sv.open .mega{display:grid}.mdesc{display:none}.top span:last-child{display:none}}
+/* hero */
+.hero{position:relative;color:#fff;min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;padding:0}
+.hero .ph{position:absolute;inset:0}
+.hero .ph svg.cr{width:62%;left:auto;right:0}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,40,31,.94) 0%,rgba(6,40,31,.78) 45%,rgba(6,40,31,.2) 100%)}
+.hero .in{position:relative;padding:110px 28px 70px}
+.hero h1{max-width:15ch}.hero p.lead{font-size:1.25rem;color:#d3ecdb;max-width:50ch;margin:24px 0 34px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.qs{position:relative;background:rgba(4,30,23,.92);display:grid;grid-template-columns:repeat(4,1fr)}
+.qs a{padding:26px 28px;border-left:1px solid rgba(163,230,176,.25);transition:.2s;display:grid;gap:4px}
+.qs a:first-child{border-left:0}.qs a:hover{background:var(--em)}
+.qs b{font-size:1.05rem;letter-spacing:-.01em}.qs span{color:#b9dcc6;font-size:.88rem;line-height:1.4}
+@media(max-width:900px){.qs{grid-template-columns:1fr 1fr}.qs a:nth-child(3){border-left:0}.hero .ov{background:rgba(6,40,31,.86)}.hero .ph svg.cr{width:100%}}
+/* head */
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:48px}.head h2{max-width:20ch}
+/* services */
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sc{background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.sc:hover{transform:translateY(-6px);box-shadow:0 26px 40px -26px rgba(6,78,59,.55)}
+.sc .ph{height:190px}.sc .b{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.sc small{color:var(--em);font-weight:700}.sc p{color:var(--mut);font-size:.96rem}
+.sc ul{margin:0;padding:14px 0 0;list-style:none;border-top:1px solid var(--line);font-size:.9rem;color:var(--mut);display:grid;gap:5px}
+.sc li::before{content:"";display:inline-block;width:6px;height:6px;background:var(--fresh);margin-right:9px}
+.sc .go{margin-top:auto;font-weight:700;color:var(--em);padding-top:8px}
+@media(max-width:1060px){.sg{grid-template-columns:1fr 1fr}}@media(max-width:600px){.sg{grid-template-columns:1fr}}
+/* about */
+.alt{background:var(--alt)}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.ag .ph{min-height:480px}
+.body{display:grid;gap:16px;margin-top:22px;color:var(--mut)}
+.pr{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.pr div{padding:18px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:1.1rem;display:flex;gap:18px;align-items:center}
+.pr span{color:var(--em);font-weight:800}
+@media(max-width:900px){.ag{grid-template-columns:1fr}.ag .ph{min-height:320px}}
+/* approach */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:4px solid var(--line);position:relative}
+.steps i{position:absolute;left:0;top:-4px;height:4px;background:var(--em);width:20%;transition:width .5s}
+.st{background:none;border:0;border-right:1px solid var(--line);font:inherit;color:inherit;text-align:left;cursor:pointer;padding:26px 22px 8px}
+.st:last-child{border-right:0}
+.st span{display:block;font-size:2.6rem;font-weight:800;color:var(--line);transition:.3s;letter-spacing:-.04em}
+.st.on span,.st.done span{color:var(--em)}
+.st b{display:block;font-size:1.15rem;margin:6px 0}.st p{color:var(--mut);font-size:.93rem}
+@media(max-width:860px){.steps{grid-template-columns:1fr}.steps i{display:none}.st{border-right:0;border-bottom:1px solid var(--line)}}
+/* industries */
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ind a{position:relative;aspect-ratio:4/3;color:#fff;display:flex;align-items:flex-end}
+.ind .ph{position:absolute;inset:0;transition:transform .5s}.ind a:hover .ph{transform:scale(1.06)}
+.ind a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(4,30,23,.9))}
+.ind b{position:relative;z-index:2;padding:18px 20px;font-size:1.05rem;letter-spacing:-.01em;line-height:1.25}
+.ind svg.ic{position:absolute;left:50%;top:38%;width:54px;height:54px;transform:translate(-50%,-50%);stroke:rgba(163,230,176,.8);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;z-index:1}
+.ind .has~svg.ic{display:none}
+@media(max-width:900px){.ind{grid-template-columns:1fr 1fr}}
+/* why */
+.dark{background:var(--ink);color:#fff}
+.dark .kick{color:var(--fresh)}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid rgba(163,230,176,.3)}
+.why div{padding:30px 26px 10px 0;margin-right:26px;border-right:1px solid rgba(163,230,176,.18)}.why div:last-child{border:0}
+.why h3{color:var(--fresh)}.why p{color:#b9dcc6;margin-top:10px}
+@media(max-width:900px){.why{grid-template-columns:1fr 1fr}.why div{border:0}}@media(max-width:560px){.why{grid-template-columns:1fr}}
+/* insights */
+.ins{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ins a .ph{aspect-ratio:16/10;margin-bottom:18px}.ins small{color:var(--em);font-weight:700}.ins h3{margin-top:8px;transition:.2s}.ins a:hover h3{color:var(--em)}
+@media(max-width:800px){.ins{grid-template-columns:1fr}}
+/* faq */
+.faq{max-width:860px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:22px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:1.1rem;letter-spacing:-.01em}
+summary::after{content:"+";font-size:1.6rem;color:var(--em);line-height:1}details[open] summary::after{content:"–"}
+summary::-webkit-details-marker{display:none}details p{color:var(--mut);padding-bottom:22px;max-width:64ch}
+/* contact */
+.final{display:grid;grid-template-columns:1fr 1fr;background:var(--deep);color:#fff}
+.final .ph{min-height:420px}
+.fc{padding:80px 56px}.fc .sub{color:#c6e8d3}
+form{display:grid;gap:14px;margin-top:30px}
+label{display:grid;gap:6px;font-weight:600;font-size:.9rem}
+input,select,textarea{font:400 16px Inter,system-ui,sans-serif;padding:13px 15px;border:1px solid transparent;background:#fff;color:#17251F;width:100%}
+textarea{min-height:100px;resize:vertical}
+.err{color:#ffd0cc;font-size:.85rem;min-height:1em;font-weight:500}
+.ok{display:none;margin-top:30px;border:1px solid var(--fresh);padding:28px}
+@media(max-width:900px){.final{grid-template-columns:1fr}.fc{padding:56px 28px}.final .ph{min-height:260px}}
+/* service page */
+#svc{display:none}.sp{padding:60px 28px 90px}.back{font:700 16px Inter,system-ui,sans-serif;color:var(--em);background:none;border:0;cursor:pointer;padding:0;margin-bottom:30px}
+.deliv{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin:44px 0;border-top:1px solid var(--line)}
+.deliv div{padding:26px 22px;border-bottom:1px solid var(--line);font-weight:700;font-size:1.1rem}
+.deliv span{display:block;color:var(--mut);font-weight:400;font-size:.92rem;margin-top:6px}
+/* footer */
+footer{background:var(--ink);color:#b9dcc6;padding:70px 0 30px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+footer h3{font-size:1rem;color:#fff;margin-bottom:14px}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer a:hover{color:#fff;text-decoration:underline}
+.fb{border-top:1px solid rgba(163,230,176,.2);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.9rem}
+@media(max-width:900px){.fg{grid-template-columns:1fr 1fr}}@media(max-width:560px){.fg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* light theme overrides */
+.top{background:var(--mint);color:var(--on)}body::before{background:var(--bg)}
+.btn{background:var(--em);border-color:var(--em);color:#fff}.btn:hover{background:transparent;color:var(--em)}
+.btn.out{background:transparent;color:var(--em);border-color:var(--em)}.btn.out:hover{background:var(--em);color:#fff}
+.btn.dk{background:var(--em);border-color:var(--em);color:#fff}.btn.dk:hover{background:transparent;color:var(--em)}
+.ph{background:linear-gradient(135deg,#DDF5E5,#bfeccb 60%,#A3E6B0)}
+.hero{color:var(--tx)}.hero .ov{background:linear-gradient(90deg,rgba(var(--ovr),.97) 0%,rgba(var(--ovr),.86) 45%,rgba(var(--ovr),.1) 100%)}
+.hero p.lead{color:var(--mut)}
+.qs{background:var(--alt);border-top:1px solid var(--line)}.qs a{border-left-color:var(--line);color:var(--tx)}.qs span{color:var(--mut)}.qs a:hover{background:var(--mint)}
+.mdesc{background:var(--mint);color:var(--tx)}.mdesc h3{color:var(--on)}.mdesc p{color:var(--mut)}.mdesc a{color:var(--em)}
+.dark{background:var(--mint);color:var(--tx)}.dark .kick{color:var(--em)}.why{border-top-color:var(--line)}.why div{border-right-color:var(--line)}.why h3{color:var(--on)}.why p{color:var(--mut)}
+.final{background:var(--mint);color:var(--tx)}.fc .sub{color:var(--mut)}input,select,textarea{border-color:var(--line)}.err{color:#b3261e}.ok{border-color:var(--em)}
+footer{background:var(--alt);color:var(--mut);border-top:1px solid var(--line)}footer h3{color:var(--tx)}footer a:hover{color:var(--em)}.fb{border-top-color:var(--line)}footer .logo{color:var(--tx)!important}
+.ind a::after{background:linear-gradient(180deg,transparent 35%,rgba(20,28,24,.82))}.ind svg.ic{stroke:var(--em)}
+@media(max-width:900px){.hero .ov{background:rgba(var(--ovr),.88)}}
+
+.chal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.chal a{border:1px solid var(--line);background:var(--bg);padding:28px;display:grid;gap:12px;align-content:start;transition:.25s}
+.chal a:hover{border-color:var(--em);transform:translateY(-4px)}
+.chal h3{font-size:1.15rem}.chal small{color:var(--em);font-weight:700}
+.eng{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:4px solid var(--line)}
+.eng div{padding:28px 28px 10px 0}.eng span{font-weight:800;color:var(--em);font-size:2rem;display:block;margin-bottom:10px}.eng p{color:var(--mut);margin-top:10px}
+@media(max-width:900px){.chal,.eng{grid-template-columns:1fr}}
+.sp{padding:30px 28px 0}
+.svh{padding:30px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.svh h1{margin:6px 0 18px}.svh .ph{min-height:360px}
+.sx{padding:70px 0;border-top:1px solid var(--line)}
+.sx h2{font-size:clamp(1.7rem,3vw,2.5rem);margin-bottom:30px;max-width:22ch}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.chk div{padding:18px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;font-weight:500}
+.chk div::before{content:"✓";color:var(--em);font-weight:800}
+.incl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.incl div{background:var(--alt);border:1px solid var(--line);padding:24px;font-weight:700;font-size:1.05rem}
+.incl span{display:block;color:var(--em);font-weight:800;margin-bottom:12px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:4px solid var(--em)}
+.how div{padding:24px 24px 6px 0}.how b{display:block;font-size:1.15rem;margin:4px 0 8px}.how p{color:var(--mut);font-size:.95rem}.how span{color:var(--em);font-weight:800}
+.oth{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.oth a{border:1px solid var(--line);padding:22px;font-weight:700;display:grid;gap:8px;transition:.2s}.oth a:hover{border-color:var(--em);background:var(--mint)}
+.oth small{color:var(--mut);font-weight:400}
+.sp .final{margin-top:20px}
+@media(max-width:900px){.svh{grid-template-columns:1fr}.chk{grid-template-columns:1fr}.svh .ph{min-height:240px}}
+
+.cl{padding:46px 0 50px;border-bottom:1px solid var(--line)}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mt{display:flex;width:max-content;animation:mq 40s linear infinite}.mq:hover .mt{animation-play-state:paused}
+.lg{display:flex;align-items:center;gap:12px;padding:0 44px;font-weight:700;font-size:1.15rem;letter-spacing:-.01em;color:var(--mut);white-space:nowrap;filter:grayscale(1);opacity:.8;transition:.25s}
+.lg:hover{filter:none;opacity:1;color:var(--tx)}.lg svg{width:30px;height:30px;fill:var(--em)}.lg img{height:34px;width:auto;display:block}
+@keyframes mq{to{transform:translateX(-50%)}}
+.tg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}
+.tc{background:var(--bg);border:1px solid var(--line);padding:32px;display:flex;flex-direction:column;gap:22px}
+.tc:first-child{background:var(--em);border-color:var(--em);color:#fff}
+.tc:first-child .tq{font-size:1.35rem}.tc:first-child .tw span{color:#e3f6e9}.tc:first-child .av{background:#fff;color:var(--em)}
+.tc .qm{font:800 3.4rem/0.6 Sora,Georgia,serif;color:var(--fresh)}
+.tq{font-size:1.1rem;line-height:1.55;letter-spacing:-.01em;flex:1}
+.tw{display:flex;gap:14px;align-items:center}.tw b{display:block}.tw span{color:var(--mut);font-size:.9rem}
+.av{width:48px;height:48px;border-radius:50%;background:var(--mint);color:var(--on);display:grid;place-items:center;font-weight:800;flex:none;overflow:hidden}.av img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.tg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mt{animation:none}.mq{overflow-x:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="p" viewBox="0 0 60 100"><path d="M30 6c-9 0-15 7-15 16 0 8 5 15 15 15s15-7 15-15C45 13 39 6 30 6z" fill="var(--h)"/><path d="M13 20c0-12 8-18 17-18s17 6 17 14c-4-6-9-8-17-8s-12 3-17 12z" fill="var(--k,#2b1d14)"/><path d="M4 100c0-30 8-55 26-55s26 25 26 55z" fill="var(--b)"/></symbol></defs></svg>
+<div class="top"><div class="wrap"><span>Mintaera Consulting LLP</span><span>Business Growth. Sales Strategy. Revenue Acceleration.</span></div></div>
+<header><div class="wrap"><div class="bar">
+<a class="logo" href="#home" aria-label="Mintaera home"><svg viewBox="0 0 32 32"><rect width="32" height="32" fill="#087A50"/><path d="M7 23V10l9 8 9-8v13" fill="none" stroke="#A3E6B0" stroke-width="3" stroke-linecap="square"/></svg>MINTAERA</a>
+<button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nv" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a>
+<div class="sv" id="sv"><button id="svb" aria-haspopup="true" aria-expanded="false">Services ▾</button>
+<div class="mega"><ul id="ml"></ul><div class="mdesc" id="md"></div></div></div>
+<a href="#industries">Industries</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav>
+<a class="btn dk cta" href="#contact">Let’s Talk Growth</a></div></div></header>
+
+<main id="home">
+<section class="hero"><div class="ph" data-k="hero"></div><div class="ov"></div>
+<div class="wrap in"><h1>Your Business Has Potential. Let’s Turn It Into Revenue.</h1>
+<p class="lead">At Mintaera, we help businesses build stronger sales strategies, acquire the right customers, optimize revenue operations, and create scalable growth opportunities.</p>
+<div class="row"><a class="btn" href="#services">Explore Our Solutions →</a><a class="btn out" href="#contact">Let’s Talk Growth</a></div></div>
+<div class="qs" id="qs"></div></section>
+
+<section class="cl" aria-label="Our clients"><div class="wrap"><span class="kick" style="margin-bottom:22px">Our clients</span></div><div class="mq" id="mq"><div class="mt" id="mt"></div></div></section>
+<section id="services"><div class="wrap"><div class="head"><div><span class="kick">Our solutions</span><h2>Solutions Designed to Move Business Forward.</h2></div>
+<p class="sub" style="margin:0">From strategic direction to end-to-end sales support, we help businesses strengthen every stage of their revenue journey.</p></div>
+<div class="sg" id="sg"></div></div></section>
+
+<section id="about" class="alt"><div class="wrap ag"><div class="ph" data-k="about"></div><div><span class="kick">About Mintaera</span><h2>Growth Doesn’t Happen by Accident. It’s Built by Strategy.</h2>
+<div class="body"><p>Mintaera Consulting partners with businesses to identify opportunities, overcome sales challenges, and build structured approaches to sustainable growth.</p><p>We combine strategic thinking, business development expertise, sales methodologies, and technology-driven solutions to help organizations move forward with clarity and confidence.</p></div>
+<div class="pr"><div><span>01</span>Strategy Before Execution</div><div><span>02</span>Relationships That Drive Growth</div><div><span>03</span>Systems Built for Scale</div></div></div></div></section>
+
+<section><div class="wrap"><div class="head"><div><span class="kick">Our approach</span><h2>How we work with you</h2></div></div>
+<div class="steps" id="steps"><i id="fill"></i></div></div></section>
+
+<section id="challenges"><div class="wrap"><div class="head"><div><span class="kick">Challenges we solve</span><h2>Recognise any of these?</h2></div><p class="sub" style="margin:0">Most growth problems show up in a handful of familiar ways. Each one has a structured fix.</p></div><div class="chal" id="chal"></div></div></section>
+<section class="alt"><div class="wrap"><div class="head"><div><span class="kick">Ways to work together</span><h2>Engagements that fit how you operate.</h2></div><p class="sub" style="margin:0">Illustrative models. We shape the scope with you during discovery.</p></div>
+<div class="eng"><div><span>01</span><h3>Focused project</h3><p>A defined piece of work with a clear scope, such as a sales strategy, a go-to-market plan or a CRM setup.</p></div><div><span>02</span><h3>Ongoing advisory</h3><p>Regular strategic guidance as you execute, with reviews of pipeline, performance and priorities.</p></div><div><span>03</span><h3>Embedded support</h3><p>Hands-on help alongside your team, from outreach and pipeline management to coaching and reporting.</p></div></div></div></section>
+<section id="industries" class="alt"><div class="wrap"><div class="head"><div><span class="kick">Industries we serve</span><h2>Built for any industry that sells.</h2></div>
+<p class="sub" style="margin:0">Mintaera is industry-agnostic. Finding, winning and keeping customers works the same way wherever you operate.</p></div><div class="ind" id="ind"></div></div></section>
+
+<section class="dark"><div class="wrap"><span class="kick">Why Mintaera?</span><h2 style="max-width:20ch">More Than Advice. A Strategic Partner in Growth.</h2>
+<div class="why"><div><h3>Business-First Thinking</h3><p>Solutions aligned with actual business objectives.</p></div><div><h3>Structured Methodologies</h3><p>Clear frameworks, measurable actions, and defined outcomes.</p></div><div><h3>Data-Informed Decisions</h3><p>Better visibility into sales performance and opportunities.</p></div><div><h3>Growth-Focused Partnerships</h3><p>Long-term thinking beyond individual transactions.</p></div></div></div></section>
+
+<section id="testimonials" class="alt"><div class="wrap"><div class="head"><div><span class="kick">Testimonials</span><h2>In our clients’ words.</h2></div><p class="sub" style="margin:0">Placeholder testimonials. Replace them with real client feedback before launch.</p></div><div class="tg" id="tg"></div></div></section>
+<section id="insights"><div class="wrap"><div class="head"><div><span class="kick">Insights</span><h2>Thinking on sales and revenue.</h2></div><p class="sub" style="margin:0">Placeholder articles until you publish your own.</p></div>
+<div class="ins"><a href="#insights"><div class="ph" data-k="i0"></div><small>Sales strategy</small><h3>Where revenue leaks between lead and close</h3></a><a href="#insights"><div class="ph" data-k="i1"></div><small>Revenue operations</small><h3>What a CRM should tell you every Monday</h3></a><a href="#insights"><div class="ph" data-k="i2"></div><small>Sales enablement</small><h3>Building a playbook your team will use</h3></a></div></div></section>
+
+<section class="alt" style="padding-top:80px"><div class="wrap"><span class="kick">FAQ</span><h2 style="margin-bottom:36px">Questions, answered.</h2><div class="faq">
+<details><summary>Do I need all four solutions?</summary><p>No. Each solution stands on its own, and many businesses start with one and add others as their needs change.</p></details>
+<details><summary>Which industries do you work with?</summary><p>Mintaera is industry-agnostic. We work wherever a business needs to find, win and keep customers.</p></details>
+<details><summary>How does an engagement begin?</summary><p>With a conversation. We discover your business, challenges and goals, then shape a roadmap that fits.</p></details>
+<details><summary>Can you work with our existing CRM and tools?</summary><p>Yes. REVPULSE™ can improve what you already use or help you implement a new system.</p></details></div></div></section>
+
+<section id="contact" style="padding:0"><div class="final"><div class="ph" data-k="contact"></div><div class="fc">
+<h2>Ready to Rethink Your Growth?</h2><p class="sub">Let’s identify what’s holding your business back and build a smarter path toward sustainable revenue growth.</p>
+<div id="fhome"></div></div></div></section>
+</main>
+
+<main id="svc" tabindex="-1"><div class="wrap sp" id="sp"></div></main>
+
+<footer><div class="wrap"><div class="fg"><div><a class="logo" href="#home" style="color:#fff">MINTAERA</a><p style="margin-top:14px">Mintaera Consulting LLP. Business Growth. Sales Strategy. Revenue Acceleration.</p></div>
+<div><h3>Quick Links</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#industries">Industries</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h3>Solutions</h3><ul id="fs"></ul></div>
+<div><h3>Contact</h3><ul><li>hello@mintaera.com</li><li>+00 000 000 0000</li><li>Office address, City, Country</li><li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a> · <a href="https://x.com/" rel="noopener">X</a> · <a href="https://www.instagram.com/" rel="noopener">Instagram</a></li></ul></div></div>
+<div class="fb"><span>© 2026 Mintaera Consulting LLP. All rights reserved.</span><span><a href="#home">Privacy Policy</a> · <a href="#home">Terms &amp; Conditions</a></span></div></div></footer>
+
+<script>
+/* PHOTOS: put an image URL or data: URI for any slot below (keys: hero, about, s0-s3, n0-n7, i0-i2, contact). Empty = illustrated placeholder. */
+const IMG={hero:'',about:'',s0:'',s1:'',s2:'',s3:'',n0:'',n1:'',n2:'',n3:'',n4:'',n5:'',n6:'',n7:'',i0:'',i1:'',i2:'',contact:''};
+const S=[
+{id:'dealflow-360',n:'DEALFLOW 360™',s:'Explore DealFlow 360',cat:'Complete Sales & Business Development',sd:'End-to-end sales support, from prospect identification to customer acquisition.',d:'End-to-end sales support, from identifying potential customers to building pipelines and supporting deal closures.',l:['Prospect Research & Targeting','Lead Generation & Outreach','Appointment Setting','Sales Pipeline Management','Deal Progression & Closing Support']},
+{id:'revenue-nexus',n:'REVENUE NEXUS™',s:'Explore Revenue Nexus',cat:'Sales & Revenue Growth Consulting',sd:'Strategic consulting to identify revenue gaps and accelerate business growth.',d:'Strategic consulting to identify revenue gaps, uncover opportunities, and build structured growth strategies.',l:['Sales Strategy Development','Go-to-Market Planning','Revenue Growth Advisory','Customer Acquisition Strategy','Sales Process Optimization']},
+{id:'salesforge',n:'SALESFORGE™',s:'Explore SalesForge',cat:'Sales Enablement & Performance',sd:'Strengthen sales teams through training, coaching, and performance optimization.',d:'Develop stronger sales teams through structured training, coaching, and performance improvement.',l:['Sales Training & Coaching','Sales Playbooks & Scripts','Pitch Development','Objection Handling','Sales Performance Assessment']},
+{id:'revpulse',n:'REVPULSE™',s:'Explore RevPulse',cat:'Revenue Operations & Automation',sd:'Build smarter sales operations through CRM, automation, and revenue intelligence.',d:'Build structured and technology-enabled sales operations through CRM, automation, and performance intelligence.',l:['CRM Implementation & Optimization','Sales Workflow Automation','Pipeline Tracking','Reporting & Dashboards','Revenue Forecasting']}];
+const $=i=>document.getElementById(i);
+const H=['#e0ac84','#8d5a3b','#f1c7a3','#b87a52','#6b4129'],B=['#087A50','#A3E6B0','#F7FBF8','#0b6a47','#DDF5E5'],K=['#2b1d14','#111','#7a4a21','#1a1a1a'];
+function crowd(seed,n){return `<svg class="cr" viewBox="0 0 ${n*88} 190" aria-hidden="true">`+Array.from({length:n},(_,i)=>{const h=120+(((i+seed)*37)%60);return `<use href="#p" x="${i*88+6}" y="${190-h}" width="${h*.6}" height="${h}" style="--h:${H[(i+seed)%5]};--b:${B[((i+seed)*3)%5]};--k:${K[(i+seed)%4]}"/>`}).join('')+'</svg>'}
+function fillPh(){document.querySelectorAll('.ph[data-k]').forEach((el,idx)=>{const u=IMG[el.dataset.k];if(u){el.style.backgroundImage=`url("${u}")`;el.classList.add('has')}el.insertAdjacentHTML('beforeend',crowd(idx,el.closest('.sc,.ins')?4:8))})}
+$('ml').innerHTML=S.map((x,i)=>`<li><button data-i="${i}">${x.n}<span aria-hidden="true">›</span></button></li>`).join('');
+function show(i){[...$('ml').querySelectorAll('button')].forEach((b,j)=>b.classList.toggle('on',i===j));const x=S[i];$('md').innerHTML=`<h3>${x.n}</h3><p>${x.sd}</p><a href="#${x.id}">${x.s} →</a>`}
+show(0);
+$('ml').querySelectorAll('button').forEach(b=>{b.onmouseenter=b.onfocus=()=>show(+b.dataset.i);b.onclick=()=>{location.hash=S[+b.dataset.i].id}});
+const sv=$('sv');let t;
+function op(v){sv.classList.toggle('open',v);$('svb').setAttribute('aria-expanded',v)}
+sv.onmouseenter=()=>{if(innerWidth>960){clearTimeout(t);op(true)}};sv.onmouseleave=()=>{t=setTimeout(()=>op(false),150)};
+$('svb').onclick=()=>op(!sv.classList.contains('open'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){op(false);$('nv').classList.remove('show')}});
+document.addEventListener('click',e=>{if(!sv.contains(e.target))op(false)});
+$('bg').onclick=()=>{const s=$('nv').classList.toggle('show');$('bg').setAttribute('aria-expanded',s)};
+$('qs').innerHTML=S.map(x=>`<a href="#${x.id}"><b>${x.n} →</b><span>${x.sd}</span></a>`).join('');
+$('sg').innerHTML=S.map((x,i)=>`<a class="sc" href="#${x.id}"><div class="ph" data-k="s${i}"></div><div class="b"><small>${x.cat}</small><h3>${x.n}</h3><p>${x.d}</p><ul>${x.l.map(l=>`<li>${l}</li>`).join('')}</ul><span class="go">${x.s} →</span></div></a>`).join('');
+$('fs').innerHTML=S.map(x=>`<li><a href="#${x.id}">${x.n}</a></li>`).join('');
+const A=[['Discover','Understand the business, challenges, and opportunities.'],['Strategize','Develop a tailored growth and sales roadmap.'],['Implement','Put the right strategies, processes, and systems into action.'],['Optimize','Measure performance and continuously improve.'],['Scale','Build repeatable processes for sustainable growth.']];
+$('steps').insertAdjacentHTML('beforeend',A.map((a,i)=>`<button class="st" data-i="${i}"><span>0${i+1}</span><b>${a[0]}</b><p>${a[1]}</p></button>`).join(''));
+const st=[...document.querySelectorAll('.st')];
+function step(i){st.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('done',j<i)});$('fill').style.width=((i+1)*20)+'%'}
+st.forEach(b=>{b.onclick=b.onmouseenter=()=>step(+b.dataset.i)});step(0);
+const P=['<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>','<path d="M12 3c3 3 4 6 3 10l-3 3-3-3c-1-4 0-7 3-10zM9 16l-3 4M15 16l3 4"/>','<path d="M3 20V9l6 4V9l6 4V5h6v15z"/>','<path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/>','<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>','<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3"/>','<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/>','<path d="M4 4l16 6-7 3-3 7z"/>'];
+$('ind').innerHTML=['Information Technology & Software','SaaS & Technology Startups','Manufacturing & Industrial','Healthcare & Wellness','Real Estate','Professional Services','Logistics & Supply Chain','Marketing & Creative Agencies'].map((n,i)=>`<a href="#contact"><div class="ph" data-k="n${i}"></div><svg class="ic" viewBox="0 0 24 24">${P[i]}</svg><b>${n}</b></a>`).join('');
+fillPh();
+document.querySelectorAll('.ind .ph svg.cr').forEach(s=>s.remove());
+document.querySelectorAll('.ind .ph.has').forEach(p=>p.parentElement.querySelector('svg.ic').style.display='none');
+
+
+const SX={
+'dealflow-360':{for:['Your team lacks capacity for prospecting and outreach','Leads arrive unevenly, or not at all','Meetings with the right decision makers are hard to book','Deals stall between proposal and close'],how:[['Define','Agree who you sell to, what you offer and what success looks like.'],['Build','Research prospects, shape outreach and set up a managed pipeline.'],['Engage','Run outreach, book appointments and keep follow-up moving.'],['Close','Support deals through to closure and leave a repeatable process.']],out:['A clearly defined target customer list','A managed, visible sales pipeline','More qualified conversations in your calendar','Support right through to deal closure'],faq:[['Do you replace our sales team?','No. DEALFLOW 360™ extends your team by covering prospecting and pipeline work, so your people can focus on conversations and closing.'],['Can we start with just one stage?','Yes. Many businesses begin with prospect research or outreach and add other stages as needed.'],['How will we see progress?','Through shared pipeline tracking and regular reviews, agreed at the start.']]},
+'revenue-nexus':{for:['Growth has stalled and the reasons are unclear','You are entering a new market or launching a new offer','Sales strategy lives in people’s heads, not on paper','You want a structured plan for acquiring customers'],how:[['Diagnose','Review your sales, customers and market to find where revenue is being lost.'],['Identify','Pinpoint the gaps and the opportunities worth pursuing first.'],['Plan','Build a tailored strategy, go-to-market plan and roadmap.'],['Guide','Support the rollout and refine the process as results come in.']],out:['A clear view of where revenue is leaking','A tailored go-to-market plan','A prioritised growth roadmap','A documented, optimised sales process'],faq:[['Is this a one-off report?','No. The aim is a working strategy and roadmap, with guidance as you put it into practice.'],['Do you need our sales data?','It helps. We work with whatever you have and show you what to start tracking.'],['Can this lead into execution support?','Yes. Many clients continue with DEALFLOW 360™ or SALESFORGE™ once the strategy is set.']]},
+'salesforge':{for:['Results vary widely from one salesperson to the next','New hires take too long to become productive','Your team struggles with objections or weak pitches','There is no shared playbook for how you sell'],how:[['Assess','Evaluate current skills, habits and performance.'],['Design','Create playbooks, scripts and a training plan around your offer.'],['Train','Run coaching and practice on real scenarios your team faces.'],['Reinforce','Track performance and keep improving over time.']],out:['A sales playbook your team can actually use','Sharper pitches and stronger objection handling','Clearer visibility of individual and team performance','A coaching rhythm that keeps skills growing'],faq:[['Is it classroom training only?','No. Training is paired with coaching and practice on your real deals and scenarios.'],['Can it work for a small team?','Yes. The programme is scoped to your team size and goals.'],['Do you build the playbooks for us?','Yes. We create playbooks, scripts and pitch material with your team so they reflect how you really sell.']]},
+'revpulse':{for:['Pipeline data is scattered across spreadsheets and inboxes','Your CRM exists but is not used consistently','Forecasts are guesswork','Manual follow-ups and reporting eat your team’s time'],how:[['Map','Document how deals move through your business today.'],['Configure','Set up or improve your CRM around that process.'],['Automate','Automate repetitive workflows, reminders and handoffs.'],['Measure','Build dashboards and forecasts the team trusts.']],out:['One reliable view of your pipeline','A CRM configured around how you sell','Fewer manual tasks through automation','Dashboards and forecasting for better decisions'],faq:[['Do we need to change our CRM?','Not necessarily. We can improve the one you have or help you choose and implement a new one.'],['Will my team adopt it?','We design around your team’s workflow and support adoption, so the system gets used.'],['Can you build custom reports?','Yes. Reporting and dashboards are part of the engagement and are shaped around the questions you need answered.']]}};
+const CH=[['Leads aren’t turning into customers','dealflow-360','DEALFLOW 360™'],['Revenue growth has stalled','revenue-nexus','REVENUE NEXUS™'],['Sales results vary across the team','salesforge','SALESFORGE™'],['No clear view of the pipeline','revpulse','REVPULSE™'],['We’re not sure who to target','dealflow-360','DEALFLOW 360™'],['Our sales process depends on individuals','revenue-nexus','REVENUE NEXUS™']];
+$('chal').innerHTML=CH.map(c=>`<a href="#${c[1]}"><small>${c[2]}</small><h3>${c[0]}</h3><span style="font-weight:700;color:var(--em)">See how we help →</span></a>`).join('');
+function mkForm(el,sel){el.innerHTML=`<form novalidate><label>Full Name<input name="n" autocomplete="name"><span class="err" data-e="n"></span></label><label>Business Email<input name="e" type="email" autocomplete="email"><span class="err" data-e="e"></span></label><label>Company Name<input name="c" autocomplete="organization"><span class="err" data-e="c"></span></label><label>Website (optional)<input name="w" type="url" placeholder="https://"></label><label>Service of Interest<select name="s"><option value="">Select a service</option>${S.map(x=>`<option${x.n===sel?' selected':''}>${x.n}</option>`).join('')}</select></label><label>Tell Us About Your Business Challenges<textarea name="m"></textarea><span class="err" data-e="m"></span></label><button class="btn" type="submit" style="justify-content:center">Let’s Talk</button></form><div class="ok" role="status" tabindex="-1"><h3>Thanks, your message is ready to send.</h3><p class="sub">This demo form has no server connected yet. Connect it to your email or CRM to receive enquiries.</p></div>`;
+const f=el.querySelector('form'),ok=el.querySelector('.ok'),b=f.querySelector('button');
+f.onsubmit=e=>{e.preventDefault();let bad=0;const v=k=>f.elements[k].value.trim(),set=(k,m)=>{f.querySelector(`[data-e=${k}]`).textContent=m;if(m)bad++};
+set('n',v('n')?'':'Enter your full name.');set('e',/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('e'))?'':'Enter a valid business email, like name@company.com.');set('c',v('c')?'':'Enter your company name.');set('m',v('m').length>9?'':'Describe your challenge in at least 10 characters.');
+if(bad)return;b.textContent='Sending…';b.disabled=true;setTimeout(()=>{f.style.display='none';ok.style.display='block';ok.focus()},600)}}
+
+/* EDIT ME: replace these with your real clients. logo = image URL or data: URI (optional); otherwise the name is shown with a placeholder mark. */
+const CLIENTS=[{n:'Client Name 01'},{n:'Client Name 02'},{n:'Client Name 03'},{n:'Client Name 04'},{n:'Client Name 05'},{n:'Client Name 06'},{n:'Client Name 07'},{n:'Client Name 08'}];
+/* EDIT ME: replace with real testimonials. photo = image URL or data: URI (optional). */
+const TESTI=[{q:'Your client’s words about what changed after working with Mintaera will appear here. Keep it specific and in their own voice.',n:'Client Name',r:'Role, Company'},{q:'A second testimonial goes here, ideally about a different service or a different industry.',n:'Client Name',r:'Role, Company'},{q:'A third testimonial goes here. Short and concrete reads best.',n:'Client Name',r:'Role, Company'}];
+const MK=['<circle cx="15" cy="15" r="13"/>','<rect x="3" y="3" width="24" height="24" rx="5"/>','<path d="M15 2l13 24H2z"/>','<path d="M15 1l12 7v14l-12 7L3 22V8z"/>','<path d="M15 2l4 9 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z"/>','<circle cx="15" cy="15" r="13" fill="none" stroke="currentColor" stroke-width="4"/>','<path d="M2 26V4h8l5 12 5-12h8v22h-7V14l-4 12h-4L9 14v12z"/>','<path d="M4 4h22v7H11v4h13v7H11v4H4z"/>'];
+const one=CLIENTS.map((c,i)=>`<div class="lg">${c.logo?`<img src="${c.logo}" alt="${c.n}">`:`<svg viewBox="0 0 30 30" aria-hidden="true">${MK[i%MK.length]}</svg>${c.n}`}</div>`).join('');
+$('mt').innerHTML=one+one;
+$('mt').querySelectorAll('.lg:nth-child(n+'+(CLIENTS.length+1)+')').forEach(e=>e.setAttribute('aria-hidden','true'));
+$('tg').innerHTML=TESTI.map(t=>`<figure class="tc" style="margin:0"><span class="qm" aria-hidden="true">“</span><blockquote class="tq" style="margin:0">${t.q}</blockquote><figcaption class="tw"><span class="av">${t.photo?`<img src="${t.photo}" alt="">`:t.n.split(' ').map(w=>w[0]).join('').slice(0,2)}</span><div><b>${t.n}</b><span>${t.r}</span></div></figcaption></figure>`).join('');
+mkForm($('fhome'),'');
+let cur=null;
+function svcPage(x){const d=SX[x.id],o=S.filter(y=>y!==x);
+$('sp').innerHTML=`<button class="back" onclick="location.hash='home'">‹ All solutions</button>
+<div class="svh"><div><span class="kick">${x.cat}</span><h1>${x.n}</h1><p class="sub" style="font-size:1.2rem;margin:0 0 28px">${x.d}</p><div class="row"><a class="btn" href="#" data-go="fsvc">Book a conversation →</a><a class="btn out" href="#" data-go="incl">See what’s included</a></div></div><div class="ph">${crowd(x.id.length,6)}</div></div>
+<div class="sx"><span class="kick">Is this right for you?</span><h2>Signs ${x.n} could help.</h2><div class="chk">${d.for.map(i=>`<div>${i}</div>`).join('')}</div></div>
+<div class="sx" id="incl"><span class="kick">What’s included</span><h2>Everything in ${x.n}.</h2><div class="incl">${x.l.map((i,k)=>`<div><span>0${k+1}</span>${i}</div>`).join('')}</div></div>
+<div class="sx"><span class="kick">How it works</span><h2>A clear path from first call to results.</h2><div class="how">${d.how.map((h,k)=>`<div><span>0${k+1}</span><b>${h[0]}</b><p>${h[1]}</p></div>`).join('')}</div></div>
+<div class="sx"><span class="kick">What you can expect</span><h2>Outcomes we work toward.</h2><div class="chk">${d.out.map(i=>`<div>${i}</div>`).join('')}</div></div>
+<div class="sx"><span class="kick">Questions</span><h2>Good to know.</h2><div class="faq">${d.faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div></div>
+<div class="sx"><span class="kick">Explore more</span><h2>Other ways we can help.</h2><div class="oth">${o.map(y=>`<a href="#${y.id}">${y.n}<small>${y.sd}</small></a>`).join('')}</div></div>
+<div class="final" id="fsvc"><div class="ph">${crowd(2,8)}</div><div class="fc"><h2>Talk to us about ${x.n}.</h2><p class="sub">Tell us about your business and what you’d like to improve. We’ll come back to you to arrange a conversation.</p><div id="fs2" style="margin-top:30px"></div></div></div>`;
+mkForm($('fs2'),x.n);
+$('sp').querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.go).scrollIntoView()})}
+function route(){const h=location.hash.slice(1),x=S.find(s=>s.id===h);op(false);$('nv').classList.remove('show');
+if(h==='contact'&&cur){$('fsvc').scrollIntoView();return}
+cur=x||null;$('home').style.display=x?'none':'';$('svc').style.display=x?'block':'none';
+if(x){svcPage(x);scrollTo(0,0);document.title=x.n+' | Mintaera Consulting LLP'}
+else if(h&&h!=='home'){setTimeout(()=>{const el=$(h);el&&el.scrollIntoView()},30)}else scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script></body></html>
