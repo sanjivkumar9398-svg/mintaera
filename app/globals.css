@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 14 156 142;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink antialiased font-sans; }
+
+@layer components {
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-[11px] font-medium uppercase tracking-[0.18em];
+  }
+  .eyebrow-light { @apply border-line bg-white text-ink/60; }
+  .eyebrow-dark { @apply border-white/15 bg-white/5 text-white/70; }
+  .h-section { @apply text-3xl font-light leading-[1.15] tracking-tight md:text-5xl; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-all duration-300; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-600 hover:shadow-[0_10px_30px_-10px_rgba(14,156,142,.7)]; }
+  .btn-white { @apply btn bg-white text-ink hover:bg-brand-50; }
+  .btn-ghost-dark { @apply btn border border-white/25 text-white hover:border-brand-300 hover:text-brand-200; }
+  .card { @apply rounded-2xl border border-line bg-white transition-all duration-300; }
+  .card-hover { @apply hover:-translate-y-1 hover:border-brand-200 hover:shadow-[0_20px_50px_-25px_rgba(11,36,32,.35)]; }
+}
+
+/* mega menu: panel unrolls downward (clip-path), content fades up, items stagger */
+@keyframes megaUnroll {
+  from { clip-path: inset(0 0 100% 0 round 0 0 16px 16px); }
+  to { clip-path: inset(0 0 0 0 round 0 0 16px 16px); }
+}
+@keyframes megaFadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes megaFade { from { opacity: 0; } to { opacity: 1; } }
+.mega-panel { animation: megaUnroll .42s cubic-bezier(.22,1,.36,1) both; }
+.mega-panel > div { animation: megaFadeUp .35s .05s cubic-bezier(.22,1,.36,1) both; }
+.mega-tab { animation: megaFade .22s ease both; }
+.mega-item { animation: megaFadeUp .4s cubic-bezier(.22,1,.36,1) both; }
+
+/* scroll reveal */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  * { animation: none !important; }
+}
+
+.grid-lines {
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.dot-map {
+  background-image: radial-gradient(rgba(14,156,142,.35) 1.2px, transparent 1.3px);
+  background-size: 14px 14px;
+}
+
+/* frosted-glass header on scroll */
+.glass-light {
+  background: linear-gradient(180deg, rgba(255,255,255,.62), rgba(255,255,255,.42));
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow: 0 1px 0 rgba(255,255,255,.7) inset, 0 10px 30px -14px rgba(11,36,32,.22);
+}
+.glass-dark {
+  background: linear-gradient(180deg, rgba(11,36,32,.55), rgba(11,36,32,.35));
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(160%);
+  box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 10px 30px -14px rgba(0,0,0,.4);
+}
+
+/* very slow drift on the hero fabric so it feels alive */
+@keyframes heroDrift {
+  from { transform: scale(1.05) translate3d(0, 0, 0); }
+  to { transform: scale(1.12) translate3d(-1.5%, 1%, 0); }
+}
+
+/* hero visual (AI + talent network) */
+@keyframes hvSpin { to { transform: rotate(360deg); } }
+@keyframes hvSpinRev { to { transform: rotate(-360deg); } }
+@keyframes hvRing { 0% { transform: translate(-50%,-50%) scale(1); opacity: .7; } 100% { transform: translate(-50%,-50%) scale(2.6); opacity: 0; } }
+@keyframes hvBreathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+@keyframes hvPing { 0% { transform: scale(1); opacity: .6; } 80%,100% { transform: scale(1.7); opacity: 0; } }
+@keyframes hvFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes hvSwap { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.hv-spin { animation: hvSpin 40s linear infinite; }
+.hv-spin-rev { animation: hvSpinRev 40s linear infinite; }
+.hv-ring { animation: hvRing 3.9s cubic-bezier(.2,.6,.3,1) infinite; }
+.hv-breathe { animation: hvBreathe 4s ease-in-out infinite; }
+.hv-ping { animation: hvPing 3s ease-out infinite; }
+.hv-float { animation: hvFloat 5s ease-in-out infinite; }
+.hv-swap { animation: hvSwap .5s cubic-bezier(.2,.8,.2,1) both; }
+
+/* hero elephant */
+@keyframes elFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes elEarL { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-5deg); } }
+@keyframes elEarR { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(5deg); } }
+@keyframes elDraw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes elGlowPulse { 0%,100% { opacity: .95; } 50% { opacity: .45; } }
+@keyframes elNode { 0%,70%,100% { transform: scale(1); opacity: 1; } 80% { transform: scale(1.6); opacity: .6; } }
+@keyframes elBlink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes elSparkRing { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.6); opacity: 0; } }
+@keyframes elSpark { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+@keyframes elSpin { to { transform: rotate(360deg); } }
+.el-float { animation: elFloat 6s ease-in-out infinite; }
+.el-ear-l, .el-ear-r { transform-box: fill-box; }
+.el-ear-l { transform-origin: 100% 35%; animation: elEarL 4.5s ease-in-out infinite; }
+.el-ear-r { transform-origin: 0% 35%; animation: elEarR 4.5s ease-in-out infinite; }
+.el-trace { stroke-dasharray: 1; stroke-dashoffset: 1; animation: elDraw 1.2s cubic-bezier(.4,0,.2,1) .2s forwards, elGlowPulse 3s ease-in-out 1.5s infinite; }
+.el-node { transform-box: fill-box; transform-origin: center; animation: elNode 2.4s ease-in-out infinite; }
+.el-eye { transform-box: fill-box; transform-origin: center; animation: elBlink 5s ease-in-out infinite; }
+.el-spark-ring { transform-box: fill-box; transform-origin: center; animation: elSparkRing 2.4s cubic-bezier(.2,.6,.3,1) infinite; }
+.el-spark { transform-box: fill-box; transform-origin: center; animation: elSpark 1.8s ease-in-out infinite; }
+.el-ring { animation: elSpin 80s linear infinite; }
+.el-ring-rev { animation: elSpin 50s linear infinite reverse; }
+@media (prefers-reduced-motion: reduce) { .el-trace { stroke-dashoffset: 0; } }
+
+/* elephant: hover = smile */
+.el-eyes-happy, .el-cheeks, .el-smile { opacity: 0; transform-box: fill-box; transform-origin: center; transition: opacity .3s ease, transform .4s cubic-bezier(.34,1.56,.64,1); }
+.el-smile { transform: scale(.3); }
+.el-cheeks { transform: scale(.6); }
+.el-eyes-normal { transition: opacity .2s ease; }
+.el-wrap:hover .el-eyes-normal { opacity: 0; }
+.el-wrap:hover .el-eyes-happy { opacity: 1; }
+.el-wrap:hover .el-smile { opacity: 1; transform: scale(1); }
+.el-wrap:hover .el-cheeks { opacity: .28; transform: scale(1); }
+.el-wrap:hover .el-ear-l { animation-duration: 1.2s; }
+.el-wrap:hover .el-ear-r { animation-duration: 1.2s; }
+
+/* elephant: ears flap faster and wider while the page scrolls */
+@keyframes elEarFlapL { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-14deg); } }
+@keyframes elEarFlapR { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(14deg); } }
+.el-scrolling .el-ear-l { animation: elEarFlapL .32s ease-in-out infinite; }
+.el-scrolling .el-ear-r { animation: elEarFlapR .32s ease-in-out infinite; }
